@@ -4,7 +4,7 @@ import pandas as pd
 from sklearn.model_selection import train_test_split
 
 # Load dataset from repository data folder
-df=pd.read_csv('/content/drive/MyDrive/M10_Advanced Machine Learning and MLOps/Project/tourism.csv')
+df = pd.read_csv("tourism_project/data/tourism.csv")
 
 # Remove unnecessary columns
 df.drop(["Unnamed: 0", "CustomerID"], axis=1, inplace=True)
