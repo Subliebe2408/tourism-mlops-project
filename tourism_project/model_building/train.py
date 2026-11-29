@@ -215,10 +215,10 @@ with mlflow.start_run():
         f1
     )
 
-    mlflow.sklearn.log_model(
+    """mlflow.sklearn.log_model(
         best_model,
         "tourism_model"
-    )
+    )"""
 
     # ======================================
     # Save Best Model Artifact
