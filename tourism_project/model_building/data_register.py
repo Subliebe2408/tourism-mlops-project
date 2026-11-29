@@ -28,8 +28,7 @@ EXPECTED_COLUMNS = [
 
 
 # Load dataset
-df=pd.read_csv('/content/drive/MyDrive/M10_Advanced Machine Learning and MLOps/Project/tourism.csv')
-
+df = pd.read_csv("tourism_project/data/tourism.csv")
 
 # Check for missing columns
 missing_cols = set(EXPECTED_COLUMNS) - set(df.columns)
